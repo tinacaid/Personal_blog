@@ -92,9 +92,3 @@ func (c *Config) DSN() string {
 // JWTExpireHours JWT 过期时间（小时）
 // AdminUsername 管理员用户名
 // AdminPassword 管理员密码
-// OSSEndpoint OSS 端点
-// OSSAccessKeyID OSS 访问密钥 ID
-// OSSAccessKeySecret OSS 访问密钥密钥
-// OSSBucket OSS 桶
-// OSSPublicHost OSS 公共主机
-// CORSOrigins CORS 允许的来源
