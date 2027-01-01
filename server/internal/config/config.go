@@ -84,3 +84,17 @@ func (c *Config) DSN() string {
 	return fmt.Sprintf("%s:%s@tcp(%s:%s)/%s?charset=utf8mb4&parseTime=True&loc=Local",
 		c.DBUser, c.DBPassword, c.DBHost, c.DBPort, c.DBName)
 }
+// DSN 数据库连接字符串
+// RedisAddr Redis 地址
+// RedisPassword Redis 密码
+// RedisDB Redis 数据库
+// JWTSecret JWT 密钥
+// JWTExpireHours JWT 过期时间（小时）
+// AdminUsername 管理员用户名
+// AdminPassword 管理员密码
+// OSSEndpoint OSS 端点
+// OSSAccessKeyID OSS 访问密钥 ID
+// OSSAccessKeySecret OSS 访问密钥密钥
+// OSSBucket OSS 桶
+// OSSPublicHost OSS 公共主机
+// CORSOrigins CORS 允许的来源
