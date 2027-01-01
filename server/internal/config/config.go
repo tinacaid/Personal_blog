@@ -85,7 +85,5 @@ func (c *Config) DSN() string {
 		c.DBUser, c.DBPassword, c.DBHost, c.DBPort, c.DBName)
 }
 // DSN 数据库连接字符串
-// RedisAddr Redis 地址
-// RedisPassword Redis 密码
-// RedisDB Redis 数据库
+
 
