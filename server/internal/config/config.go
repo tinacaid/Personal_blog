@@ -88,7 +88,4 @@ func (c *Config) DSN() string {
 // RedisAddr Redis 地址
 // RedisPassword Redis 密码
 // RedisDB Redis 数据库
-// JWTSecret JWT 密钥
-// JWTExpireHours JWT 过期时间（小时）
-// AdminUsername 管理员用户名
-// AdminPassword 管理员密码
+
