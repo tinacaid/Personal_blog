@@ -1,6 +1,6 @@
 # Personal Blog · 个人博客
 
-一个前后端分离的个人博客 / 个人主页项目：前端基于 **Vue 3 + TypeScript + Vite + Element Plus**，后端基于 **Go + Gin + GORM + MySQL + Redis + 阿里云 OSS**  地址：http://43.136.42.104:9866/#/。
+一个前后端分离的个人博客 / 个人主页项目：前端基于 **Vue 3 + TypeScript + Vite + Element Plus**，后端基于 **Go + Gin + GORM + MySQL + Redis + 阿里云 OSS**  地址：http://43.136.42.104:9866/#/
 
 网站采用亮色米白基调与立体卡片视觉风格，包含首屏视频欢迎页、个人介绍、生活影集、技术栈、学习 / 项目 / 成就 / 写作 / 探索等模块化内容、文章更新、访客留言板以及完整的后台管理端。
 
